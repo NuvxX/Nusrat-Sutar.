@@ -1,4 +1,4 @@
-# Nusrat-Sutar.
+# `Nusrat-Sutar`
 `PPS Self Learning`
 
 # Student Details
