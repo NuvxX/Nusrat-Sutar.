@@ -1,7 +1,7 @@
 # Nusrat-Sutar.
-##PPS Self Learning 
+`PPS Self Learning`
 
-##Student Details
+#Student Details
 
 - Name: Nusrat Sutar
 - Roll Number / PRN: 54
@@ -9,7 +9,7 @@
 - Department: CSE
 - Academic Year: 2026-2027
 
-  ##Programs
+  #Programs
 
 - assignment1_a.c - Syntax error correction
 - assignment1_b.c - Logical error correction
